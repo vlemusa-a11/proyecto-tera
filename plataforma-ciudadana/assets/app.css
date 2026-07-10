@@ -1,0 +1,107 @@
+:root{
+  --navy-900:#0f1b33; --navy-800:#16233f; --navy-700:#1c2c4d;
+  --accent-purple:#8b5cf6; --text-muted:#94a3b8; --ink:#111827;
+  --cat-cultura:#8b5cf6; --cat-deportes:#f97316; --cat-seguridad:#ef4444;
+  --cat-obras:#f59e0b; --cat-salud:#06b6d4; --cat-medio:#10b981;
+  --cat-transito:#3b82f6; --cat-aseo:#22c55e;
+}
+*{font-family:'Segoe UI', system-ui, -apple-system, sans-serif; box-sizing:border-box;}
+body{margin:0; background:#f4f5f7; color:var(--ink);}
+a{text-decoration:none;}
+
+.app-shell{display:flex; min-height:100vh;}
+
+/* SIDEBAR */
+.sidebar{
+  width:240px; flex:0 0 240px; background:var(--navy-900); color:#fff;
+  display:flex; flex-direction:column; padding:22px 18px; position:sticky; top:0; height:100vh;
+}
+.sidebar-brand{display:flex; align-items:center; gap:10px;}
+.sidebar-brand .icon-badge{
+  width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.08);
+  display:flex;align-items:center;justify-content:center;font-size:16px;border:1px solid rgba(255,255,255,.12);
+}
+.sidebar-brand .name{font-weight:700; font-size:13px; line-height:1.1;}
+.sidebar-brand .sub{font-size:10.5px; color:var(--text-muted);}
+.sidebar-tag{
+  margin:18px 0 22px; font-size:10px; font-weight:700; letter-spacing:.05em;
+  color:#c4b5fd; background:rgba(139,92,246,.12); padding:8px 10px; border-radius:8px; line-height:1.5;
+}
+.sidebar-section{font-size:10px; font-weight:700; letter-spacing:.08em; color:#64748b; margin:14px 4px 8px;}
+.sidebar-nav{display:flex; flex-direction:column; gap:2px;}
+.sidebar-nav a{
+  display:flex; align-items:center; gap:10px; color:#cbd5e1; font-size:13.5px; font-weight:500;
+  padding:9px 10px; border-radius:8px; position:relative;
+}
+.sidebar-nav a:hover{background:rgba(255,255,255,.06); color:#fff;}
+.sidebar-nav a.active{background:#fff; color:var(--navy-900); font-weight:700;}
+.sidebar-nav a .count{
+  margin-left:auto; background:#334155; color:#fff; font-size:10.5px; font-weight:700;
+  padding:1px 7px; border-radius:20px;
+}
+.sidebar-nav a.active .count{background:var(--navy-900); color:#fff;}
+.badge-admin{margin-left:auto; background:#fbbf24; color:#78350f; font-size:9.5px; font-weight:700; padding:2px 6px; border-radius:5px;}
+.sidebar-user{
+  margin-top:auto; display:flex; align-items:center; gap:10px; padding-top:16px; border-top:1px solid rgba(255,255,255,.08);
+}
+.sidebar-user .avatar{
+  width:32px;height:32px;border-radius:50%;background:var(--accent-purple);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;
+}
+.sidebar-user .uname{font-size:12.5px; font-weight:600;}
+.sidebar-user .urole{font-size:10.5px; color:var(--text-muted);}
+
+/* MAIN AREA */
+.main-area{flex:1; display:flex; flex-direction:column; min-width:0;}
+.topbar{
+  background:#fff; border-bottom:1px solid #e5e7eb; padding:14px 28px;
+  display:flex; align-items:center; justify-content:space-between;
+}
+.breadcrumb{font-size:13px; color:#6b7280;}
+.topbar-actions{display:flex; align-items:center; gap:16px; font-size:16px; color:#6b7280;}
+.status-pill{
+  display:flex; align-items:center; gap:6px; font-size:11.5px; font-weight:600; color:#166534;
+  background:#dcfce7; padding:5px 10px; border-radius:20px;
+}
+.status-pill i{font-size:7px;}
+.content-area{padding:26px 28px; flex:1;}
+
+/* GENERIC UI */
+.page-header{display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:20px; flex-wrap:wrap; gap:12px;}
+.page-title{font-size:23px; font-weight:700; margin:0;}
+.page-subtitle{font-size:13.5px; color:#6b7280; margin-top:2px;}
+.btn-dark-app{background:#0f172a; color:#fff; border:none; padding:10px 16px; font-size:13.5px; font-weight:600; border-radius:9px;}
+.btn-dark-app:hover{background:var(--navy-700); color:#fff;}
+
+.filter-pills{display:flex; gap:8px; overflow-x:auto; padding-bottom:6px; margin-bottom:20px;}
+.filter-pills a{
+  white-space:nowrap; font-size:12.5px; font-weight:600; color:#374151; background:#fff;
+  border:1px solid #e5e7eb; padding:7px 14px; border-radius:20px;
+}
+.filter-pills a.active{background:#0f172a; color:#fff; border-color:#0f172a;}
+
+.card-app{background:#fff; border-radius:14px; box-shadow:0 1px 4px rgba(15,23,42,.06); border:1px solid #eef0f3; margin-bottom:18px;}
+.cat-badge{display:inline-block; font-size:11px; font-weight:700; padding:4px 10px; border-radius:20px; color:#fff;}
+.cat-Cultura{background:var(--cat-cultura);} .cat-Deportes{background:var(--cat-deportes);}
+.cat-Seguridad{background:var(--cat-seguridad);} .cat-Obras{background:var(--cat-obras);}
+.cat-Salud{background:var(--cat-salud);} .cat-Medio-Ambiente{background:var(--cat-medio);}
+.cat-Transito{background:var(--cat-transito);} .cat-Aseo-y-Ornato{background:var(--cat-aseo);}
+
+.estado-pill{font-size:11px; font-weight:700; padding:4px 10px; border-radius:20px;}
+.estado-Pendiente{background:#fee2e2; color:#991b1b;}
+.estado-En-proceso{background:#fef3c7; color:#92400e;}
+.estado-Resuelto{background:#dcfce7; color:#166534;}
+
+.stat-card{background:#fff; border-radius:14px; padding:20px; border:1px solid #eef0f3; box-shadow:0 1px 4px rgba(15,23,42,.05);}
+.stat-num{font-size:26px; font-weight:700;}
+.stat-label{font-size:12.5px; color:#6b7280;}
+.stat-delta{font-size:11.5px; font-weight:700; color:#16a34a;}
+
+table.table-app th{font-size:11px; text-transform:uppercase; color:#6b7280; border-bottom:1px solid #e5e7eb; font-weight:700;}
+table.table-app td{font-size:13.5px; vertical-align:middle;}
+
+@media (max-width:900px){
+  .sidebar{position:fixed; z-index:50; transform:translateX(-100%); transition:.2s;}
+  .sidebar.open{transform:translateX(0);}
+  .content-area{padding:18px;}
+}
